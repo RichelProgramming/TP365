@@ -1,0 +1,15 @@
+Modèle,Hyperparamètres,Accuracy,Rappel attaque,F1 attaque
+RANDOM FOREST,défaut,0.765,0.608,0.7466
+REGRESSION LOGISTIQUE,défaut,0.7543,0.6245,0.7432
+ARBRE,défaut,0.7853,0.6465,0.7742
+MLP,défaut,0.7858,0.6793,0.7831
+ISOLATION FOREST,seuil = P95 du normal,0.7884,0.674,0.7839
+XGBOOST,défaut,0.7999,0.6705,0.7923
+SVM,défaut,0.7462,0.6107,0.7326
+AUTOENCODEUR,seuil = P95 du normal,0.8836,0.8645,0.8942
+MLP AMELIORE,défaut,0.7907,0.6867,0.7888
+RF OPTIMISE,"{'n_estimators': 100, 'min_samples_leaf': 1, 'max_depth': None}",0.765,0.608,0.7466
+XGB OPTIMISE,"{'subsample': 0.8, 'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.2}",0.796,0.6633,0.7873
+LOGREG + StandardScaler,{'scaler': 'StandardScaler'},0.7543,0.6245,0.7432
+LOGREG + MinMaxScaler,{'scaler': 'MinMaxScaler'},0.7551,0.6257,0.7441
+HYBRIDE RF+AE,RF optimisé OU autoencodeur,0.9068,0.9082,0.9174

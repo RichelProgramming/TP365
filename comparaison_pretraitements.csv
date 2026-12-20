@@ -1,0 +1,6 @@
+Version,Variables,Accuracy,Rappel attaque,F1 attaque,Temps (s)
+RF sans pondération,122,0.765,0.608,0.747,12.0
+RF class_weight=balanced,122,0.777,0.629,0.762,11.3
+RF 30 variables,30,0.744,0.572,0.718,7.4
+"LogReg V1 (Standard, toutes variables)",122,0.754,0.624,0.743,8.4
+LogReg V2 (log + 30 var. + MinMax),30,0.749,0.62,0.738,1.3

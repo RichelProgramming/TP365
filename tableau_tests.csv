@@ -1,0 +1,16 @@
+Test,Attendu,Obtenu,Statut
+Détection DoS,taux >= 0.8,0.96,OK
+Détection Probe,taux >= 0.7,1.00,OK
+Détection R2L,taux >= 0.2,0.71,OK
+Détection U2R,taux >= 0.2,0.81,OK
+Faux positifs (trafic normal),taux <= 0.15,0.096,OK
+Latence moyenne par connexion,<= 100 ms,64.0 ms,OK
+Flux volumineux (10 000 connexions),<= 10 s,0.2 s,OK
+Journal complet et horodaté,"2 lignes, clés présentes",2 lignes,OK
+Niveaux de gravité cohérents,CRITIQUE/ELEVEE/MOYENNE/aucune,"['CRITIQUE', 'ELEVEE', 'MOYENNE', None]",OK
+Robustesse : valeurs manquantes,pas de plantage,pas de plantage,OK
+Robustesse : colonnes manquantes,pas de plantage,pas de plantage,OK
+Robustesse : valeurs extrêmes,pas de plantage,pas de plantage,OK
+Robustesse : texte à la place d'un nombre,pas de plantage,pas de plantage,OK
+Robustesse : colonne inconnue,pas de plantage,pas de plantage,OK
+Installation propre (README),suivre le README,à faire à la main sur une autre machine,A VERIFIER

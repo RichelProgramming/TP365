@@ -1,0 +1,3 @@
+Système,Accuracy,Précision,Rappel,F1,Faux positifs (%),Faux négatifs (%)
+Supervisé seul,0.8,0.968,0.671,0.792,2.925,32.946
+Hybride (supervisé + AE),0.908,0.926,0.911,0.919,9.597,8.852
